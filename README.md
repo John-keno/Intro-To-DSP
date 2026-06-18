@@ -13,6 +13,7 @@ A beginner-friendly, hands-on workshop covering the fundamentals of Digital Sign
 - [Project Structure](#project-structure)
 - [Prerequisites](#prerequisites)
 - [Installation](#installation)
+- [VS Code Setup](#vs-code-setup)
 - [Usage](#usage)
 - [Session Details](#session-details)
 - [Technologies Used](#technologies-used)
@@ -117,6 +118,33 @@ jupyter notebook
 ```
 
 Then open any of the session notebooks to begin.
+
+---
+
+## 💻 VS Code Setup
+
+### Recommended Extensions
+
+When you open this project in VS Code, you'll be prompted to install recommended extensions that enhance your experience with Jupyter notebooks and Python development.
+
+**Automatically Recommended:**
+- **Jupyter** — Full Jupyter notebook support with interactive cells
+- **Python** — Python language support, debugging, and intellisense
+- **Jupyter Keymap** — Familiar keyboard shortcuts for Jupyter users
+- **Jupyter Cell Tags** — Organize and tag cells for better navigation
+- **Jupyter Slideshow** — Convert notebooks to presentations
+- **Pylance** — Advanced Python language server with type checking
+- **Ruff** — Fast Python linter for code quality
+
+### Install Recommendations
+
+When you open the project, VS Code will show a notification at the bottom right:
+
+> ✨ "Recommended extensions for this workspace" [View] [Install All]
+
+Click **Install All** to install them all at once, or **View** to select specific ones.
+
+Alternatively, open the Extensions panel (`Ctrl+Shift+X` / `Cmd+Shift+X`) and search for extensions from the "@recommended" category.
 
 ---
 
